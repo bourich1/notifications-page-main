@@ -45,6 +45,7 @@ body{
 .notification{
     margin: 5px;
     padding: 3px;
+    cursor: pointer;
 }
 .noti-card{
     display: flex;
